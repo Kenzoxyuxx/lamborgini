@@ -1,0 +1,23 @@
+:root {
+  --black: #0a0a0a;
+  --dark-gray: #1a1a1a;
+  --darker-gray: #141414;
+  --yellow: #f5c518;
+  --yellow-dim: rgba(245, 197, 24, 0.15);
+  --yellow-glow: rgba(245, 197, 24, 0.4);
+  --white: #ffffff;
+  --light-gray: #b0b0b0;
+  --mid-gray: #666666;
+  --grid-line: rgba(255, 255, 255, 0.025);
+  --green: #4caf50;
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --nav-height: 70px;
+  --side-indicator-width: 60px;
+
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-snap: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+}

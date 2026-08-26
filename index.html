@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lamborghini Aventador S Coupé</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <link rel="stylesheet" href="css/exterior.css">
+  <link rel="stylesheet" href="css/specs.css">
+  <link rel="stylesheet" href="css/features.css">
+  <link rel="stylesheet" href="css/contact.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">LAMBORGHINI</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Loading Experience...</div>
+    </div>
+  </div>
+
+  <nav id="main-nav">
+    <div class="nav-left">
+      <div class="nav-logo">
+        <svg viewBox="0 0 100 100" class="lamborghini-shield">
+          <path d="M50 5 L90 25 L90 75 L50 95 L10 75 L10 25 Z" fill="none" stroke="var(--yellow)" stroke-width="2"/>
+          <path d="M50 15 L80 30 L80 70 L50 85 L20 70 L20 30 Z" fill="var(--yellow)" opacity="0.15"/>
+          <text x="50" y="55" text-anchor="middle" fill="var(--yellow)" font-family="Montserrat" font-weight="800" font-size="14">L</text>
+        </svg>
+      </div>
+    </div>
+    <div class="nav-center" id="nav-menu">
+      <a href="#hero" class="nav-link active" data-section="0">Models</a>
+      <a href="#gallery" class="nav-link" data-section="1">Gallery</a>
+      <a href="#exterior" class="nav-link" data-section="2">Exterior</a>
+      <a href="#specs" class="nav-link" data-section="3">Specifications</a>
+      <a href="#features" class="nav-link" data-section="4">Features</a>
+      <a href="#contact" class="nav-link" data-section="5">Contact us</a>
+    </div>
+    <div class="nav-right">
+      <button class="lang-btn active">EN</button>
+      <button class="lang-btn">RU</button>
+      <button class="hamburger" id="hamburger-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="scroll-indicator-left">
+    <span class="scroll-text">SCROLL DOWN</span>
+    <div class="scroll-line"></div>
+  </div>
+
+  <div class="scroll-indicator-right">
+    <div class="section-number">
+      <span class="section-dash"></span>
+      <span class="section-num">01</span>
+    </div>
+  </div>
+
+  <div class="social-icons">
+    <a href="#" class="social-icon" aria-label="Facebook">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="#" class="social-icon" aria-label="Twitter">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5 0-.28-.03-.56-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+    </a>
+    <a href="#" class="social-icon" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="#" class="social-icon" aria-label="YouTube">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="var(--black)"/></svg>
+    </a>
+  </div>
+
+  <main id="scroll-container">
+
+    <section id="hero" class="section" data-index="0">
+      <div class="hero-bg-shapes">
+        <div class="slash-shape slash-1"></div>
+        <div class="slash-shape slash-2"></div>
+        <div class="slash-shape slash-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-subtitle">Lamborghini</p>
+          <h1 class="hero-title">
+            <span class="title-line">Aventador</span>
+            <span class="title-line title-accent">S Coupé</span>
+          </h1>
+          <p class="hero-description">A new paradigm of super sports car performance.<br>Unleashing 740 hp of pure adrenaline.</p>
+          <a href="#contact" class="btn-outline hero-btn">TEST DRIVE</a>
+        </div>
+        <div class="hero-car">
+          <img src="assets/images/hero.jpg" alt="Lamborghini Aventador S Coupé" class="hero-car-img">
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section" data-index="1">
+      <div class="gallery-bg-shapes">
+        <div class="slash-shape slash-g1"></div>
+        <div class="slash-shape slash-g2"></div>
+      </div>
+      <div class="gallery-content">
+        <div class="gallery-header">
+          <h2 class="section-title">Gallery</h2>
+          <p class="section-subtitle">Explore the Aventador S Coupé from every angle</p>
+          <div class="gallery-nav-arrows">
+            <button class="gallery-arrow gallery-prev" aria-label="Previous">&lt;</button>
+            <span class="gallery-counter"><span class="gallery-current">01</span> / <span class="gallery-total">03</span></span>
+            <button class="gallery-arrow gallery-next" aria-label="Next">&gt;</button>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <div class="hex-item hex-small hex-pos-tl" data-index="0">
+            <div class="hex-inner" style="background: url('assets/images/gallery-set1.png') center/cover no-repeat;"></div>
+          </div>
+          <div class="hex-item hex-small hex-pos-tr" data-index="1">
+            <div class="hex-inner" style="background: url('assets/images/gallery-set2.jpg') center/cover no-repeat;"></div>
+          </div>
+          <div class="hex-item hex-large hex-center" data-index="2">
+            <div class="hex-inner" style="background: url('assets/images/gallery-set3.jpg') center/cover no-repeat;"></div>
+          </div>
+          <div class="hex-item hex-small hex-pos-bl" data-index="3">
+            <div class="hex-inner" style="background: url('assets/images/hero.jpg') center/cover no-repeat;"></div>
+          </div>
+          <div class="hex-item hex-small hex-pos-br" data-index="4">
+            <div class="hex-inner" style="background: url('assets/images/exterior.jpg') center/cover no-repeat;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="exterior" class="section" data-index="2">
+      <div class="exterior-bg-shapes">
+        <div class="slash-shape slash-e1"></div>
+        <div class="slash-shape slash-e2"></div>
+      </div>
+      <div class="exterior-content">
+        <div class="exterior-text">
+          <h2 class="section-title">Exterior</h2>
+          <p class="section-subtitle">Designed to dominate. Every line, every curve, every surface is crafted to maximize aerodynamic efficiency and visual impact.</p>
+          <div class="exterior-details">
+            <div class="detail-item">
+              <span class="detail-label">Length</span>
+              <span class="detail-value">4,869 mm</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Width</span>
+              <span class="detail-value">2,033 mm</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Height</span>
+              <span class="detail-value">1,136 mm</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">Wheelbase</span>
+              <span class="detail-value">2,779 mm</span>
+            </div>
+          </div>
+        </div>
+        <div class="exterior-3d">
+          <img src="assets/images/exterior.jpg" alt="Aventador S Coupé Exterior" class="exterior-img">
+          <div id="exterior-canvas-container">
+            <div class="rotate-hint">
+              <span class="rotate-icon">360°</span>
+              <span class="rotate-text">Drag the picture to rotate the car</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="section" data-index="3">
+      <div class="specs-bg-shapes">
+        <div class="slash-shape slash-s1"></div>
+      </div>
+      <div class="specs-content">
+        <div class="specs-left">
+          <h2 class="section-title">Specifications</h2>
+          <div class="specs-categories">
+            <div class="spec-category">
+              <h3 class="spec-cat-title">Engine</h3>
+              <div class="spec-row">
+                <span class="spec-label">Type</span>
+                <span class="spec-value">V12, 60°, naturally aspirated</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Displacement</span>
+                <span class="spec-value" data-count="6498" data-suffix=" cm³">0 cm³</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Max. Power</span>
+                <span class="spec-value" data-count="740" data-suffix=" hp @ 8,500 rpm">0 hp</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Max. Torque</span>
+                <span class="spec-value" data-count="690" data-suffix=" Nm @ 5,500 rpm">0 Nm</span>
+              </div>
+            </div>
+            <div class="spec-category">
+              <h3 class="spec-cat-title">Transmission</h3>
+              <div class="spec-row">
+                <span class="spec-label">Type</span>
+                <span class="spec-value">7-speed ISR (Independent Shifting Rod)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Drive</span>
+                <span class="spec-value">AWD (Haldex Gen IV)</span>
+              </div>
+            </div>
+            <div class="spec-category">
+              <h3 class="spec-cat-title">Dynamics</h3>
+              <div class="spec-row">
+                <span class="spec-label">0-100 km/h</span>
+                <span class="spec-value" data-count="2.9" data-suffix=" s" data-decimal="1">0 s</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Top Speed</span>
+                <span class="spec-value" data-count="350" data-suffix=" km/h">0 km/h</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Weight</span>
+                <span class="spec-value" data-count="1575" data-suffix=" kg">0 kg</span>
+              </div>
+            </div>
+            <div class="spec-category">
+              <h3 class="spec-cat-title">Safety</h3>
+              <div class="spec-row">
+                <span class="spec-label">Brakes</span>
+                <span class="spec-value">Carbon ceramic, 400mm front / 380mm rear</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-label">Airbags</span>
+                <span class="spec-value">Front + side</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="specs-right">
+          <img src="assets/images/engine.jpg" alt="V12 Engine" class="specs-engine-img">
+          <div id="specs-canvas-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section" data-index="4">
+      <div class="features-bg-shapes">
+        <div class="slash-shape slash-f1"></div>
+      </div>
+      <div class="features-content">
+        <div class="features-left">
+          <h2 class="section-title">Features</h2>
+          <div class="features-list">
+            <div class="feature-item active" data-feature="steering">
+              <div class="feature-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="var(--yellow)" stroke-width="2"><circle cx="24" cy="24" r="18"/><path d="M24 6v18m0 0l-8 10m8-10l8 10"/></svg>
+              </div>
+              <div class="feature-info">
+                <h4 class="feature-name">4 Wheel Steering</h4>
+                <p class="feature-desc">Rear wheels turn up to 3° in opposite direction at low speeds for agility, and in same direction at high speeds for stability.</p>
+                <a href="#" class="feature-more">SEE MORE</a>
+              </div>
+            </div>
+            <div class="feature-item" data-feature="suspension">
+              <div class="feature-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="var(--yellow)" stroke-width="2"><rect x="8" y="20" width="32" height="8" rx="2"/><path d="M14 28v8m10-8v8m10-8v8"/></svg>
+              </div>
+              <div class="feature-info">
+                <h4 class="feature-name">Magnetorheological Suspension</h4>
+                <p class="feature-desc">Magnetic fluid dampers adjust in real-time for optimal ride comfort or track performance at the push of a button.</p>
+                <a href="#" class="feature-more">SEE MORE</a>
+              </div>
+            </div>
+            <div class="feature-item" data-feature="brakes">
+              <div class="feature-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="var(--yellow)" stroke-width="2"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="3" fill="var(--yellow)"/></svg>
+              </div>
+              <div class="feature-info">
+                <h4 class="feature-name">Carbon Ceramic Brakes</h4>
+                <p class="feature-desc">Standard carbon ceramic brakes offer exceptional stopping power with reduced fade and 50% less weight than steel discs.</p>
+                <a href="#" class="feature-more">SEE MORE</a>
+              </div>
+            </div>
+            <div class="feature-item" data-feature="ldvi">
+              <div class="feature-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="var(--yellow)" stroke-width="2"><path d="M8 24h32M24 8v32"/><circle cx="24" cy="24" r="16"/></svg>
+              </div>
+              <div class="feature-info">
+                <h4 class="feature-name">LDVI System</h4>
+                <p class="feature-desc">Lamborghini Dinamica Veicolo Integrata — the central brain that coordinates all vehicle dynamics systems for predictive response.</p>
+                <a href="#" class="feature-more">SEE MORE</a>
+              </div>
+            </div>
+            <div class="feature-item" data-feature="aero">
+              <div class="feature-icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="var(--yellow)" stroke-width="2"><path d="M4 24c8-16 16-16 24 0s16 0 16 0"/><path d="M12 24c4-8 8-8 12 0s8 0 12 0"/></svg>
+              </div>
+              <div class="feature-info">
+                <h4 class="feature-name">Active Aerodynamics</h4>
+                <p class="feature-desc">The active rear wing and front flaps continuously adjust to optimize downforce, drag, and cooling in real-time.</p>
+                <a href="#" class="feature-more">SEE MORE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="features-right">
+          <div class="car-diagram">
+            <img src="assets/images/features-topdown.jpg" alt="Top-down view" class="features-car-img">
+            <div class="feature-animation-layer" id="feature-anim"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" data-index="5">
+      <div class="contact-bg">
+        <img src="assets/images/contact-rear.jpg" alt="Aventador S Coupé Rear View" class="contact-car-img">
+        <div class="contact-gradient"></div>
+      </div>
+      <div class="contact-content">
+        <div class="contact-form-wrap">
+          <h2 class="contact-title">Ready to go?</h2>
+          <p class="contact-subtitle">Book your exclusive test drive experience</p>
+          <form id="test-drive-form" novalidate>
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Name</label>
+              <input type="text" id="form-name" name="name" class="form-input" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="form-email" class="form-label">Your Email</label>
+              <input type="email" id="form-email" name="email" class="form-input" required autocomplete="email">
+            </div>
+            <button type="submit" class="btn-outline form-btn">TEST DRIVE</button>
+          </form>
+          <div class="form-success" id="form-success">
+            <div class="success-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="#4caf50" stroke-width="2"/><path d="M18 30l8 8 16-16" stroke="#4caf50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="success-text">SENT!</p>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <div class="footer-col">
+            <h5 class="footer-heading">Address</h5>
+            <p>Via Modena, 12<br>40138 Bologna BO, Italy</p>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-heading">Opening Hours</h5>
+            <p>Mon - Fri: 9:00 - 18:00<br>Sat: 10:00 - 16:00</p>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-heading">Phone</h5>
+            <p>+39 051 959 1111</p>
+          </div>
+          <div class="footer-col">
+            <h5 class="footer-heading">Email</h5>
+            <p>info@lamborghini.com</p>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/parallax.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/exterior3d.js"></script>
+  <script src="js/specs.js"></script>
+  <script src="js/features.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

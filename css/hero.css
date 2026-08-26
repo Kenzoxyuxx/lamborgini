@@ -1,0 +1,126 @@
+#hero {
+  background: transparent;
+}
+
+.hero-bg-shapes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.slash-shape {
+  position: absolute;
+  background: var(--yellow);
+  opacity: 0.08;
+}
+
+.slash-1 {
+  width: 400px;
+  height: 800px;
+  top: -100px;
+  right: 15%;
+  clip-path: polygon(30% 0%, 100% 0%, 70% 100%, 0% 100%);
+  animation: slash-drift 20s ease-in-out infinite;
+}
+
+.slash-2 {
+  width: 250px;
+  height: 600px;
+  top: 50px;
+  right: 35%;
+  clip-path: polygon(20% 0%, 100% 0%, 80% 100%, 0% 100%);
+  opacity: 0.04;
+  animation: slash-drift 25s ease-in-out infinite reverse;
+}
+
+.slash-3 {
+  width: 150px;
+  height: 400px;
+  bottom: -50px;
+  right: 10%;
+  clip-path: polygon(40% 0%, 100% 0%, 60% 100%, 0% 100%);
+  opacity: 0.06;
+  animation: slash-drift 18s ease-in-out infinite 3s;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: clamp(0.8rem, 1vw, 1rem);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 1rem;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.title-line {
+  display: block;
+  font-size: clamp(3rem, 6vw, 6rem);
+  color: var(--white);
+}
+
+.title-accent {
+  color: var(--yellow);
+  font-size: clamp(3.5rem, 7vw, 7rem);
+}
+
+.hero-description {
+  font-size: clamp(0.9rem, 1.1vw, 1.05rem);
+  color: var(--light-gray);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  max-width: 420px;
+}
+
+.hero-btn {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.hero-car {
+  flex: 1;
+  max-width: 700px;
+  position: relative;
+}
+
+.hero-car-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 20px 60px rgba(245, 197, 24, 0.15));
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 2rem;
+  }
+  .hero-text { max-width: 100%; }
+  .hero-car { max-width: 90%; }
+  .hero-description { margin-left: auto; margin-right: auto; }
+}
